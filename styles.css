@@ -4,5 +4,5 @@ h2{color:#000666; font-size:24px; font-weight:bold}
 h3{color:#000666; font-size:18px; font-weight:bold; font-style:italic}
 p{font-size:16px;}
 .answer{color:#000666; font-size:18px; font-weight:bold; font-style:italic}
-img:hover{transform: scale(1.1);}
-img{transition: transform 0.3s ease;}
+table img:hover{transform: scale(1.1);}
+table img{transition: transform 0.3s ease;}

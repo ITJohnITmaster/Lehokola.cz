@@ -6,5 +6,5 @@ p{font-size:16px;}
 .answer{color:#000666; font-size:18px; font-weight:bold; font-style:italic}
 table img:hover{transform: scale(1.1);}
 table img{transition: transform 0.3s ease;}
-img{transition: transform 0.3s ease;}
-img:hover{transform: scale(1.1);}
+p img{transition: transform 0.3s ease;}
+p img:hover{transform: scale(1.1);}
